@@ -149,11 +149,11 @@ export default function Home() {
             <div className="orbit orbit-one" />
             <div className="orbit orbit-two" />
             <div className="portrait-frame">
-              <div className="portrait-placeholder">
-                <span className="portrait-cross">✳</span>
-                <span>YOUR<br />PHOTO<br />GOES HERE</span>
-                <small>FIG. 01 — DEBO, IRL</small>
-              </div>
+              <img
+                className="portrait-photo"
+                src="/debopriya-profile.png"
+                alt="Debopriya Debnath smiling outdoors"
+              />
             </div>
             <div className="floating-note note-top">BUILDING THINGS<br />THAT FEEL USEFUL.</div>
             <div className="floating-note note-bottom">PART LOGIC<br />PART EVERYTHING ELSE ♡</div>
